@@ -3,12 +3,12 @@
   "source": "YouTube public pages",
   "channelId": "UCHPes4lqVxxQ0KG8mNfGcAw",
   "handle": "@toogoodtech",
-  "fetchedAt": "2026-09-28T20:11:22.951Z",
+  "fetchedAt": "2026-10-07T14:13:34Z",
   "public": {
     "title": "Too Good Tech",
-    "subscriberCount": 442,
-    "viewCount": 139460,
-    "videoCount": 109
+    "subscriberCount": 460,
+    "viewCount": 154573,
+    "videoCount": 111
   },
   "creatorAnalytics": {
     "source": "YouTube Studio",
@@ -68,45 +68,54 @@
       "brand": "Hume Health",
       "videoId": "h-HXN-outqk",
       "title": "Hume Band 2.0 Review — A Huge Upgrade, But Not Perfect",
-      "publishedAt": "2026-08-06T22:29:57Z",
-      "views": 20710,
-      "likes": 175,
+      "publishedAt": "2026-08-06T15:29:57-07:00",
+      "views": 23511,
+      "likes": 185,
       "comments": 62
     }
   },
   "recentVideos": [
     {
+      "id": "VKxyFxZWd4U",
+      "title": "I Tested the $40 SOUNDPEATS Air6 HS — Here Is The Result",
+      "publishedAt": "2026-10-04T12:11:14-07:00",
+      "views": 242,
+      "likes": 4,
+      "comments": 7,
+      "duration": "PT8M25S"
+    },
+    {
       "id": "x_xKpzu8_wQ",
       "title": "This Toothbrush Can Actually SEE Plaque?! USmile D50 Review",
-      "publishedAt": "2026-09-28T19:14:17Z",
-      "views": 16,
-      "likes": 5,
-      "comments": 7,
+      "publishedAt": "2026-09-28T12:14:17-07:00",
+      "views": 1517,
+      "likes": 7,
+      "comments": 18,
       "duration": "PT5M25S"
     },
     {
       "id": "P9wPVeOf2tY",
       "title": "NEEWER NR01 144FT Outdoor String Lights Review & Installation",
-      "publishedAt": "2026-09-12T00:15:40Z",
-      "views": 408,
+      "publishedAt": "2026-09-11T17:15:40-07:00",
+      "views": 478,
       "likes": 3,
       "comments": 4,
-      "duration": "PT8M19S"
+      "duration": "PT8M18S"
     },
     {
       "id": "2pP-SNxUZps",
       "title": "Wireless XLR Actually Works?! Xvive U35 Review",
-      "publishedAt": "2026-08-25T18:51:43Z",
-      "views": 972,
-      "likes": 15,
-      "comments": 19,
-      "duration": "PT12M58S"
+      "publishedAt": "2026-08-25T11:51:43-07:00",
+      "views": 1025,
+      "likes": 16,
+      "comments": 20,
+      "duration": "PT12M57S"
     },
     {
       "id": "iG0tiBATHlQ",
       "title": "Keychron K2 HE Review — This Thing Is Ridiculously Good",
-      "publishedAt": "2026-08-16T21:11:00Z",
-      "views": 875,
+      "publishedAt": "2026-08-16T14:11:00-07:00",
+      "views": 1125,
       "likes": 12,
       "comments": 18,
       "duration": "PT8M42S"
@@ -114,20 +123,11 @@
     {
       "id": "t6nAgEWURKE",
       "title": "NUBWO HG04L Review: Is This $22 Gaming Headset Worth It?",
-      "publishedAt": "2026-08-10T17:43:13Z",
-      "views": 695,
+      "publishedAt": "2026-08-10T10:43:13-07:00",
+      "views": 749,
       "likes": 13,
       "comments": 24,
-      "duration": "PT8M40S"
-    },
-    {
-      "id": "h-HXN-outqk",
-      "title": "Hume Band 2.0 Review — A Huge Upgrade, But Not Perfect",
-      "publishedAt": "2026-08-06T22:29:57Z",
-      "views": 20710,
-      "likes": 175,
-      "comments": 62,
-      "duration": "PT11M47S"
+      "duration": "PT8M39S"
     }
   ]
 }
