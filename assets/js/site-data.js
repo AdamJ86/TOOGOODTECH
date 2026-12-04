@@ -1,149 +1,149 @@
 /* TooGoodTech — data layer.
    Production file lives at ./channel-data.json (refreshed outside the browser;
    no API key is ever shipped to the client). FALLBACK below mirrors the
-   snapshot dated 2026-12-04T16:37:00Z and is used only if that fetch fails. */
+   snapshot dated 2026-12-04T17:30:31.0465429Z and is used only if that fetch fails. */
 
 export const FALLBACK = {
-  "schemaVersion": 1,
-  "source": "YouTube public pages",
-  "channelId": "UCHPes4lqVxxQ0KG8mNfGcAw",
-  "handle": "@toogoodtech",
-  "fetchedAt": "2026-12-04T16:37:00Z",
-  "public": {
-    "title": "Too Good Tech",
-    "subscriberCount": 548,
-    "viewCount": 231596,
-    "videoCount": 119
-  },
-  "creatorAnalytics": {
-    "source": "YouTube Studio",
-    "snapshotLabel": "Creator-provided Studio snapshot",
-    "capturedAt": "2026-12-04",
-    "window": "Last 28 days",
-    "uniqueViewersLast28Days": 16100,
-    "age": {
-      "13-17": 1.2,
-      "18-24": 5.2,
-      "25-34": 31.0,
-      "35-44": 34.6,
-      "45-54": 17.5,
-      "55-64": 8.1,
-      "65+": 2.5
-    },
-    "gender": {
-      "male": 83.0,
-      "female": 17.1
-    },
-    "device": {
-      "tv": 25.2,
-      "desktop": 27.2,
-      "mobile": 41.1,
-      "tablet": 6.3
-    },
-    "geographyLast28Days": {
-      "United States": 36.9,
-      "India": 17.9,
-      "Indonesia": 6.5,
-      "United Kingdom": 3.7,
-      "Canada": 3.6
-    },
-    "geographyMetric": "Views",
-    "geographyWindow": "Last 28 days",
-    "geographyContentFilter": "All",
-    "geographyCapturedAt": "2026-12-04",
-    "audienceType": {
-      "new": 96.8,
-      "casual": 3.1,
-      "regular": 0.0
-    }
-  },
-  "brandProof": {
-    "paidPartnerships": 6,
-    "paidPartnerNames": [
-      "FIFINE",
-      "Hume Health",
-      "Stellar Data Recovery",
-      "NUBWO",
-      "Arboleaf",
-      "UQO"
-    ],
-    "productCollaborations": 8,
-    "productCollaborationNames": [
-      "Keychron",
-      "Neewer",
-      "Sabrent",
-      "Aeocky",
-      "USmile",
-      "Xvive",
-      "SOUNDPEATS",
-      "LiberNovo"
-    ],
-    "featuredCampaign": {
-      "brand": "Hume Health",
-      "videoId": "h-HXN-outqk",
-      "title": "Hume Band 2.0 Review — A Huge Upgrade, But Not Perfect",
-      "publishedAt": "2026-08-06T15:29:57-07:00",
-      "views": 33656,
-      "likes": 229,
-      "comments": 77
-    }
-  },
-  "recentVideos": [
-    {
-      "id": "y0NseUzHFnI",
-      "title": "FIFINE BM66 Pro vs BM88 Pro – My 49″ Monitor Decided It",
-      "publishedAt": "2026-12-03T10:30:29-08:00",
-      "views": 305,
-      "likes": 2,
-      "comments": 2,
-      "duration": "PT7M46S"
-    },
-    {
-      "id": "-ZbqTWnFIFA",
-      "title": "My Basement KILLED my PC... Aeocky 50 Pint Dehumidifier",
-      "publishedAt": "2026-11-11T14:59:26-08:00",
-      "views": 10853,
-      "likes": 5,
-      "comments": 9,
-      "duration": "PT6M9S"
-    },
-    {
-      "id": "8DFPzUA7Y9Y",
-      "title": "FIFINE AM8PROT vs. Shure MV7X: Are You Serious...",
-      "publishedAt": "2026-10-27T13:55:42-07:00",
-      "views": 776,
-      "likes": 12,
-      "comments": 19,
-      "duration": "PT11M4S"
-    },
-    {
-      "id": "cHCOJgNCj4U",
-      "title": "Is a $13 Wallet Tracker Any Good? UQO T2 Review",
-      "publishedAt": "2026-10-25T14:46:21-07:00",
-      "views": 2909,
-      "likes": 7,
-      "comments": 14,
-      "duration": "PT7M21S"
-    },
-    {
-      "id": "Gp6tK6jcvr8",
-      "title": "NUBWO HG08 Review: So Much to Like, One Thing I'd Change",
-      "publishedAt": "2026-10-13T08:26:57-07:00",
-      "views": 1105,
-      "likes": 7,
-      "comments": 8,
-      "duration": "PT7M36S"
-    },
-    {
-      "id": "VKxyFxZWd4U",
-      "title": "I Tested the $40 SOUNDPEATS Air6 HS — Here Is The Result",
-      "publishedAt": "2026-10-04T12:11:14-07:00",
-      "views": 1195,
-      "likes": 12,
-      "comments": 8,
-      "duration": "PT8M25S"
-    }
-  ]
+    "schemaVersion":  1,
+    "source":  "YouTube Data API v3",
+    "channelId":  "UCHPes4lqVxxQ0KG8mNfGcAw",
+    "handle":  "@toogoodtech",
+    "fetchedAt":  "2026-12-04T17:30:31.0465429Z",
+    "public":  {
+                   "title":  "Too Good Tech",
+                   "subscriberCount":  548,
+                   "viewCount":  231596,
+                   "videoCount":  119
+               },
+    "creatorAnalytics":  {
+                             "source":  "YouTube Studio",
+                             "snapshotLabel":  "Creator-provided Studio snapshot",
+                             "capturedAt":  "2026-12-04",
+                             "window":  "Last 28 days",
+                             "uniqueViewersLast28Days":  16100,
+                             "age":  {
+                                         "13-17":  1.2,
+                                         "18-24":  5.2,
+                                         "25-34":  31.0,
+                                         "35-44":  34.6,
+                                         "45-54":  17.5,
+                                         "55-64":  8.1,
+                                         "65+":  2.5
+                                     },
+                             "gender":  {
+                                            "male":  83.0,
+                                            "female":  17.1
+                                        },
+                             "device":  {
+                                            "tv":  25.2,
+                                            "desktop":  27.2,
+                                            "mobile":  41.1,
+                                            "tablet":  6.3
+                                        },
+                             "geographyLast28Days":  {
+                                                         "United States":  36.9,
+                                                         "India":  17.9,
+                                                         "Indonesia":  6.5,
+                                                         "United Kingdom":  3.7,
+                                                         "Canada":  3.6
+                                                     },
+                             "geographyMetric":  "Views",
+                             "geographyWindow":  "Last 28 days",
+                             "geographyContentFilter":  "All",
+                             "geographyCapturedAt":  "2026-12-04",
+                             "audienceType":  {
+                                                  "new":  96.8,
+                                                  "casual":  3.1,
+                                                  "regular":  0.0
+                                              }
+                         },
+    "brandProof":  {
+                       "paidPartnerships":  6,
+                       "paidPartnerNames":  [
+                                                "FIFINE",
+                                                "Hume Health",
+                                                "Stellar Data Recovery",
+                                                "NUBWO",
+                                                "Arboleaf",
+                                                "UQO"
+                                            ],
+                       "productCollaborations":  8,
+                       "productCollaborationNames":  [
+                                                         "Keychron",
+                                                         "Neewer",
+                                                         "Sabrent",
+                                                         "Aeocky",
+                                                         "USmile",
+                                                         "Xvive",
+                                                         "SOUNDPEATS",
+                                                         "LiberNovo"
+                                                     ],
+                       "featuredCampaign":  {
+                                                "brand":  "Hume Health",
+                                                "videoId":  "h-HXN-outqk",
+                                                "title":  "Hume Band 2.0 Review â€” A Huge Upgrade, But Not Perfect",
+                                                "publishedAt":  "2026-08-06T15:29:57-07:00",
+                                                "views":  33663,
+                                                "likes":  229,
+                                                "comments":  77
+                                            }
+                   },
+    "recentVideos":  [
+                         {
+                             "id":  "y0NseUzHFnI",
+                             "title":  "FIFINE BM66 Pro vs BM88 Pro – My 49″ Monitor Decided It",
+                             "publishedAt":  "2026-12-03T18:30:29Z",
+                             "views":  305,
+                             "likes":  2,
+                             "comments":  2,
+                             "duration":  "PT7M46S"
+                         },
+                         {
+                             "id":  "-ZbqTWnFIFA",
+                             "title":  "My Basement KILLED my PC... Aeocky 50 Pint Dehumidifier",
+                             "publishedAt":  "2026-11-11T22:59:26Z",
+                             "views":  10851,
+                             "likes":  5,
+                             "comments":  9,
+                             "duration":  "PT6M9S"
+                         },
+                         {
+                             "id":  "8DFPzUA7Y9Y",
+                             "title":  "FIFINE AM8PROT vs. Shure MV7X: Are You Serious...",
+                             "publishedAt":  "2026-10-27T20:55:42Z",
+                             "views":  776,
+                             "likes":  12,
+                             "comments":  19,
+                             "duration":  "PT11M4S"
+                         },
+                         {
+                             "id":  "cHCOJgNCj4U",
+                             "title":  "Is a $13 Wallet Tracker Any Good? UQO T2 Review",
+                             "publishedAt":  "2026-10-25T21:46:21Z",
+                             "views":  2909,
+                             "likes":  7,
+                             "comments":  14,
+                             "duration":  "PT7M21S"
+                         },
+                         {
+                             "id":  "Gp6tK6jcvr8",
+                             "title":  "NUBWO HG08 Review: So Much to Like, One Thing I\u0027d Change",
+                             "publishedAt":  "2026-10-13T15:26:57Z",
+                             "views":  1105,
+                             "likes":  7,
+                             "comments":  8,
+                             "duration":  "PT7M37S"
+                         },
+                         {
+                             "id":  "VKxyFxZWd4U",
+                             "title":  "I Tested the $40 SOUNDPEATS Air6 HS — Here Is The Result",
+                             "publishedAt":  "2026-10-04T19:11:14Z",
+                             "views":  1195,
+                             "likes":  12,
+                             "comments":  8,
+                             "duration":  "PT8M25S"
+                         }
+                     ]
 };
 
 export const CHANNEL_DATA_URL = './channel-data.json';
