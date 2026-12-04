@@ -18,40 +18,43 @@ export const FALLBACK = {
   "creatorAnalytics": {
     "source": "YouTube Studio",
     "snapshotLabel": "Creator-provided Studio snapshot",
-    "uniqueViewersLast28Days": 9100,
+    "capturedAt": "2026-12-04",
+    "window": "Last 28 days",
+    "uniqueViewersLast28Days": 16100,
     "age": {
-      "13-17": 6.2,
-      "18-24": 8.7,
-      "25-34": 36.1,
-      "35-44": 30.3,
-      "45-54": 11,
-      "55-64": 3.9,
-      "65+": 4
+      "13-17": 1.2,
+      "18-24": 5.2,
+      "25-34": 31.0,
+      "35-44": 34.6,
+      "45-54": 17.5,
+      "55-64": 8.1,
+      "65+": 2.5
     },
     "gender": {
-      "male": 82.3,
-      "female": 17.7
+      "male": 83.0,
+      "female": 17.1
     },
     "device": {
-      "tv": 39.4,
-      "desktop": 34.9,
-      "mobile": 20.6,
-      "tablet": 5
+      "tv": 25.2,
+      "desktop": 27.2,
+      "mobile": 41.1,
+      "tablet": 6.3
     },
     "geographyLast28Days": {
-      "United States": 40.4,
-      "United Kingdom": 8.5,
-      "Canada": 3.9,
-      "Australia": 2.4,
-      "India": 2.2
+      "United States": 36.9,
+      "India": 17.9,
+      "Indonesia": 6.5,
+      "United Kingdom": 3.7,
+      "Canada": 3.6
     },
     "geographyMetric": "Views",
     "geographyWindow": "Last 28 days",
     "geographyContentFilter": "All",
-    "geographyCapturedAt": "2026-08-12",
+    "geographyCapturedAt": "2026-12-04",
     "audienceType": {
-      "new": 98.8,
-      "casual": 1.1
+      "new": 96.8,
+      "casual": 3.1,
+      "regular": 0.0
     }
   },
   "brandProof": {
