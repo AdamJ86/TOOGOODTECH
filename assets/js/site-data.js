@@ -1,14 +1,14 @@
 /* TooGoodTech — data layer.
    Production file lives at ./channel-data.json (refreshed outside the browser;
    no API key is ever shipped to the client). FALLBACK below mirrors the
-   snapshot dated 2026-12-04T17:36:22.3349439Z and is used only if that fetch fails. */
+   snapshot dated 2026-12-04T17:44:11.0937446Z and is used only if that fetch fails. */
 
 export const FALLBACK = {
     "schemaVersion":  1,
     "source":  "YouTube Data API v3",
     "channelId":  "UCHPes4lqVxxQ0KG8mNfGcAw",
     "handle":  "@toogoodtech",
-    "fetchedAt":  "2026-12-04T17:36:22.3349439Z",
+    "fetchedAt":  "2026-12-04T17:44:11.0937446Z",
     "public":  {
                    "title":  "Too Good Tech",
                    "subscriberCount":  548,
