@@ -1,19 +1,19 @@
 /* TooGoodTech — data layer.
    Production file lives at ./channel-data.json (refreshed outside the browser;
    no API key is ever shipped to the client). FALLBACK below mirrors the
-   snapshot dated 2026-08-16T22:05:37.2429729Z and is used only if that fetch fails. */
+   snapshot dated 2026-12-04T16:37:00Z and is used only if that fetch fails. */
 
 export const FALLBACK = {
   "schemaVersion": 1,
   "source": "YouTube public pages",
   "channelId": "UCHPes4lqVxxQ0KG8mNfGcAw",
   "handle": "@toogoodtech",
-  "fetchedAt": "2026-08-16T22:05:37.2429729Z",
+  "fetchedAt": "2026-12-04T16:37:00Z",
   "public": {
     "title": "Too Good Tech",
-    "subscriberCount": 332,
-    "viewCount": 98795,
-    "videoCount": 93
+    "subscriberCount": 548,
+    "viewCount": 231596,
+    "videoCount": 119
   },
   "creatorAnalytics": {
     "source": "YouTube Studio",
@@ -55,84 +55,90 @@ export const FALLBACK = {
     }
   },
   "brandProof": {
-    "paidPartnerships": 5,
+    "paidPartnerships": 6,
     "paidPartnerNames": [
       "FIFINE",
       "Hume Health",
       "Stellar Data Recovery",
       "NUBWO",
-      "Arboleaf"
+      "Arboleaf",
+      "UQO"
     ],
-    "productCollaborations": 3,
+    "productCollaborations": 8,
     "productCollaborationNames": [
       "Keychron",
       "Neewer",
-      "Sabrent"
+      "Sabrent",
+      "Aeocky",
+      "USmile",
+      "Xvive",
+      "SOUNDPEATS",
+      "LiberNovo"
     ],
     "featuredCampaign": {
       "brand": "Hume Health",
       "videoId": "h-HXN-outqk",
       "title": "Hume Band 2.0 Review — A Huge Upgrade, But Not Perfect",
-      "publishedAt": "2026-08-06T22:29:57Z",
-      "views": 3913,
-      "likes": 50,
-      "comments": 40
+      "publishedAt": "2026-08-06T15:29:57-07:00",
+      "views": 33656,
+      "likes": 229,
+      "comments": 77
     }
   },
   "recentVideos": [
     {
-      "id": "iG0tiBATHlQ",
-      "title": "The Walmart Keyboard That Gamers Are Sleeping On | K2 HE",
-      "publishedAt": "2026-08-16T21:11:00Z",
-      "views": 9,
-      "likes": 3,
-      "comments": 0,
-      "duration": "PT8M42S"
+      "id": "y0NseUzHFnI",
+      "title": "FIFINE BM66 Pro vs BM88 Pro – My 49″ Monitor Decided It",
+      "publishedAt": "2026-12-03T10:30:29-08:00",
+      "views": 305,
+      "likes": 2,
+      "comments": 2,
+      "duration": "PT7M46S"
     },
     {
-      "id": "t6nAgEWURKE",
-      "title": "This $22 Gaming Headset Is Shockingly Good… But There’s a Catch",
-      "publishedAt": "2026-08-10T17:43:13Z",
-      "views": 546,
-      "likes": 8,
+      "id": "-ZbqTWnFIFA",
+      "title": "My Basement KILLED my PC... Aeocky 50 Pint Dehumidifier",
+      "publishedAt": "2026-11-11T14:59:26-08:00",
+      "views": 10853,
+      "likes": 5,
+      "comments": 9,
+      "duration": "PT6M9S"
+    },
+    {
+      "id": "8DFPzUA7Y9Y",
+      "title": "FIFINE AM8PROT vs. Shure MV7X: Are You Serious...",
+      "publishedAt": "2026-10-27T13:55:42-07:00",
+      "views": 776,
+      "likes": 12,
       "comments": 19,
-      "duration": "PT8M40S"
+      "duration": "PT11M4S"
     },
     {
-      "id": "h-HXN-outqk",
-      "title": "Hume Band 2.0 Review — A Huge Upgrade, But Not Perfect",
-      "publishedAt": "2026-08-06T22:29:57Z",
-      "views": 3913,
-      "likes": 50,
-      "comments": 40,
-      "duration": "PT11M47S"
-    },
-    {
-      "id": "_uQBnNE71Ds",
-      "title": "I Turned My Laptop Into a Triple Monitor Setup... Here's What Happened",
-      "publishedAt": "2026-07-14T17:29:43Z",
-      "views": 381,
-      "likes": 13,
+      "id": "cHCOJgNCj4U",
+      "title": "Is a $13 Wallet Tracker Any Good? UQO T2 Review",
+      "publishedAt": "2026-10-25T14:46:21-07:00",
+      "views": 2909,
+      "likes": 7,
       "comments": 14,
-      "duration": "PT11M"
+      "duration": "PT7M21S"
     },
     {
-      "id": "vyO3QzSO4Gc",
-      "title": "I Tested the Arboleaf Full Body Scale — Worth It?",
-      "publishedAt": "2026-06-30T14:48:51Z",
-      "views": 860,
-      "likes": 15,
-      "comments": 14,
-      "duration": "PT10M54S"
+      "id": "Gp6tK6jcvr8",
+      "title": "NUBWO HG08 Review: So Much to Like, One Thing I'd Change",
+      "publishedAt": "2026-10-13T08:26:57-07:00",
+      "views": 1105,
+      "likes": 7,
+      "comments": 8,
+      "duration": "PT7M36S"
     },
     {
-      "id": "W-88B2ch21g",
-      "title": "The Best Streaming Setup for Beginners | WORTH IT?",
-      "publishedAt": "2026-06-16T21:31:38Z",
-      "views": 1300,
-      "likes": 25,
-      "comments": 34,
-      "duration": "PT11M21S"
+      "id": "VKxyFxZWd4U",
+      "title": "I Tested the $40 SOUNDPEATS Air6 HS — Here Is The Result",
+      "publishedAt": "2026-10-04T12:11:14-07:00",
+      "views": 1195,
+      "likes": 12,
+      "comments": 8,
+      "duration": "PT8M25S"
     }
   ]
 };
@@ -193,6 +199,15 @@ export const thumbUrl = (id, q = 'hqdefault') => 'https://i.ytimg.com/vi/' + id 
 
 /* Category labels are editorial, derived from each video's own subject. */
 const CATEGORY = {
+  y0NseUzHFnI: 'Creator Gear',
+  '-ZbqTWnFIFA': 'Smart Home',
+  '8DFPzUA7Y9Y': 'Audio',
+  cHCOJgNCj4U: 'Everyday Tech',
+  Gp6tK6jcvr8: 'Audio',
+  VKxyFxZWd4U: 'Audio',
+  x_xKpzu8_wQ: 'Health Tech',
+  P9wPVeOf2tY: 'Smart Home',
+  '2pP-SNxUZps': 'Audio',
   iG0tiBATHlQ: 'Keyboards',
   t6nAgEWURKE: 'Audio',
   'h-HXN-outqk': 'Wearables',
@@ -209,9 +224,15 @@ export const BRANDS = [
   { name: 'Stellar Data Recovery', category: 'Software', url: 'https://stellarinfo.com', kind: 'Paid' },
   { name: 'NUBWO', category: 'Gaming audio', url: 'https://www.nubwo.com', kind: 'Paid' },
   { name: 'Arboleaf', category: 'Smart wellness', url: 'https://www.arboleaf.com', kind: 'Paid' },
+  { name: 'UQO', category: 'Smart trackers', url: 'https://www.youtube.com/watch?v=cHCOJgNCj4U', kind: 'Paid' },
   { name: 'Keychron', category: 'Mechanical keyboards', url: 'https://keychron.com', kind: 'Collab' },
   { name: 'Neewer', category: 'Lighting & photography', url: 'https://neewer.com', kind: 'Collab' },
-  { name: 'Sabrent', category: 'Storage & accessories', url: 'https://sabrent.com', kind: 'Collab' }
+  { name: 'Sabrent', category: 'Storage & accessories', url: 'https://sabrent.com', kind: 'Collab' },
+  { name: 'Aeocky', category: 'Home air & dehumidifiers', url: 'https://www.aeocky.com', kind: 'Collab' },
+  { name: 'USmile', category: 'Oral care tech', url: 'https://www.usmile.com', kind: 'Collab' },
+  { name: 'Xvive', category: 'Wireless audio', url: 'https://xvive.com/audio/', kind: 'Collab' },
+  { name: 'SOUNDPEATS', category: 'Earbuds & audio', url: 'https://www.soundpeats.com', kind: 'Collab' },
+  { name: 'LiberNovo', category: 'Ergonomic seating', url: 'https://www.libernovo.com', kind: 'Collab' }
 ];
 
 export const FORMSPREE_ENDPOINT = 'https://formspree.io/f/mjglwkgw';
