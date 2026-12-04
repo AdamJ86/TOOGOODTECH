@@ -46,7 +46,9 @@ function Get-IsoDurationSeconds([string]$duration) {
   return ([int]$match.Groups[1].Value * 3600) + ([int]$match.Groups[2].Value * 60) + [int]$match.Groups[3].Value
 }
 
-$existing = Get-Content -Raw -LiteralPath $outputPath | ConvertFrom-Json
+# Read as UTF-8 explicitly: Windows PowerShell 5.1 otherwise assumes the ANSI
+# code page and garbles characters such as em dashes on every run.
+$existing = [System.IO.File]::ReadAllText($outputPath, [System.Text.Encoding]::UTF8) | ConvertFrom-Json
 $channelUri = 'https://www.googleapis.com/youtube/v3/channels?part=snippet,statistics&id=' + $channelId + '&key=' + $ApiKey
 $playlistUri = 'https://www.googleapis.com/youtube/v3/playlistItems?part=snippet,contentDetails&playlistId=' + $uploadsPlaylist + '&maxResults=30&key=' + $ApiKey
 
@@ -77,14 +79,16 @@ foreach ($entry in $playlistItems) {
 }
 
 $campaignId = $existing.brandProof.featuredCampaign.videoId
-$campaignVideo = $videoById[$campaignId]
-if ($null -eq $campaignVideo -and $campaignId) {
-  # The campaign video can be older than the latest uploads, so fetch it directly.
-  $campaignUri = 'https://www.googleapis.com/youtube/v3/videos?part=statistics&id=' + $campaignId + '&key=' + $ApiKey
+$campaignVideo = $null
+if ($campaignId) {
+  # Fetch the campaign video directly: it can be older than the latest uploads,
+  # and its title is taken fresh from YouTube rather than carried over.
+  $campaignUri = 'https://www.googleapis.com/youtube/v3/videos?part=snippet,statistics&id=' + $campaignId + '&key=' + $ApiKey
   $campaignVideo = (Invoke-RestMethod -Uri $campaignUri).items | Select-Object -First 1
 }
 $featuredCampaign = $existing.brandProof.featuredCampaign
 if ($null -ne $campaignVideo) {
+  $featuredCampaign.title = $campaignVideo.snippet.title
   $featuredCampaign.views = [int64]$campaignVideo.statistics.viewCount
   $featuredCampaign.likes = [int64]$campaignVideo.statistics.likeCount
   $featuredCampaign.comments = [int64]$campaignVideo.statistics.commentCount

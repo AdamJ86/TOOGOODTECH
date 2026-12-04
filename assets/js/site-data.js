@@ -1,14 +1,14 @@
 /* TooGoodTech — data layer.
    Production file lives at ./channel-data.json (refreshed outside the browser;
    no API key is ever shipped to the client). FALLBACK below mirrors the
-   snapshot dated 2026-12-04T17:30:31.0465429Z and is used only if that fetch fails. */
+   snapshot dated 2026-12-04T17:36:22.3349439Z and is used only if that fetch fails. */
 
 export const FALLBACK = {
     "schemaVersion":  1,
     "source":  "YouTube Data API v3",
     "channelId":  "UCHPes4lqVxxQ0KG8mNfGcAw",
     "handle":  "@toogoodtech",
-    "fetchedAt":  "2026-12-04T17:30:31.0465429Z",
+    "fetchedAt":  "2026-12-04T17:36:22.3349439Z",
     "public":  {
                    "title":  "Too Good Tech",
                    "subscriberCount":  548,
@@ -81,7 +81,7 @@ export const FALLBACK = {
                        "featuredCampaign":  {
                                                 "brand":  "Hume Health",
                                                 "videoId":  "h-HXN-outqk",
-                                                "title":  "Hume Band 2.0 Review â€” A Huge Upgrade, But Not Perfect",
+                                                "title":  "Hume Band 2.0 Review — A Huge Upgrade, But Not Perfect",
                                                 "publishedAt":  "2026-08-06T15:29:57-07:00",
                                                 "views":  33663,
                                                 "likes":  229,
@@ -102,7 +102,7 @@ export const FALLBACK = {
                              "id":  "-ZbqTWnFIFA",
                              "title":  "My Basement KILLED my PC... Aeocky 50 Pint Dehumidifier",
                              "publishedAt":  "2026-11-11T22:59:26Z",
-                             "views":  10851,
+                             "views":  10853,
                              "likes":  5,
                              "comments":  9,
                              "duration":  "PT6M9S"
