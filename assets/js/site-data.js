@@ -1,18 +1,18 @@
 /* TooGoodTech — data layer.
    Production file lives at ./channel-data.json (refreshed outside the browser;
    no API key is ever shipped to the client). FALLBACK below mirrors the
-   snapshot dated 2026-12-04T17:44:11.0937446Z and is used only if that fetch fails. */
+   snapshot dated 2026-12-08T06:08:44.1184921Z and is used only if that fetch fails. */
 
 export const FALLBACK = {
     "schemaVersion":  1,
     "source":  "YouTube Data API v3",
     "channelId":  "UCHPes4lqVxxQ0KG8mNfGcAw",
     "handle":  "@toogoodtech",
-    "fetchedAt":  "2026-12-04T17:44:11.0937446Z",
+    "fetchedAt":  "2026-12-08T06:08:44.1184921Z",
     "public":  {
                    "title":  "Too Good Tech",
-                   "subscriberCount":  548,
-                   "viewCount":  231596,
+                   "subscriberCount":  553,
+                   "viewCount":  236745,
                    "videoCount":  119
                },
     "creatorAnalytics":  {
@@ -83,18 +83,18 @@ export const FALLBACK = {
                                                 "videoId":  "h-HXN-outqk",
                                                 "title":  "Hume Band 2.0 Review — A Huge Upgrade, But Not Perfect",
                                                 "publishedAt":  "2026-08-06T15:29:57-07:00",
-                                                "views":  33663,
-                                                "likes":  229,
+                                                "views":  33989,
+                                                "likes":  230,
                                                 "comments":  77
                                             }
                    },
     "recentVideos":  [
                          {
                              "id":  "y0NseUzHFnI",
-                             "title":  "FIFINE BM66 Pro vs BM88 Pro – My 49″ Monitor Decided It",
+                             "title":  "RGB on a Mic Boom Arm?! FIFINE BM66 Pro vs BM88 Pro",
                              "publishedAt":  "2026-12-03T18:30:29Z",
-                             "views":  305,
-                             "likes":  2,
+                             "views":  1247,
+                             "likes":  3,
                              "comments":  2,
                              "duration":  "PT7M46S"
                          },
@@ -102,7 +102,7 @@ export const FALLBACK = {
                              "id":  "-ZbqTWnFIFA",
                              "title":  "My Basement KILLED my PC... Aeocky 50 Pint Dehumidifier",
                              "publishedAt":  "2026-11-11T22:59:26Z",
-                             "views":  10853,
+                             "views":  10877,
                              "likes":  5,
                              "comments":  9,
                              "duration":  "PT6M9S"
@@ -111,7 +111,7 @@ export const FALLBACK = {
                              "id":  "8DFPzUA7Y9Y",
                              "title":  "FIFINE AM8PROT vs. Shure MV7X: Are You Serious...",
                              "publishedAt":  "2026-10-27T20:55:42Z",
-                             "views":  776,
+                             "views":  793,
                              "likes":  12,
                              "comments":  19,
                              "duration":  "PT11M4S"
@@ -120,16 +120,16 @@ export const FALLBACK = {
                              "id":  "cHCOJgNCj4U",
                              "title":  "Is a $13 Wallet Tracker Any Good? UQO T2 Review",
                              "publishedAt":  "2026-10-25T21:46:21Z",
-                             "views":  2909,
-                             "likes":  7,
-                             "comments":  14,
+                             "views":  2929,
+                             "likes":  8,
+                             "comments":  16,
                              "duration":  "PT7M21S"
                          },
                          {
                              "id":  "Gp6tK6jcvr8",
                              "title":  "NUBWO HG08 Review: So Much to Like, One Thing I\u0027d Change",
                              "publishedAt":  "2026-10-13T15:26:57Z",
-                             "views":  1105,
+                             "views":  1110,
                              "likes":  7,
                              "comments":  8,
                              "duration":  "PT7M37S"
@@ -138,7 +138,7 @@ export const FALLBACK = {
                              "id":  "VKxyFxZWd4U",
                              "title":  "I Tested the $40 SOUNDPEATS Air6 HS — Here Is The Result",
                              "publishedAt":  "2026-10-04T19:11:14Z",
-                             "views":  1195,
+                             "views":  1238,
                              "likes":  12,
                              "comments":  8,
                              "duration":  "PT8M25S"
