@@ -3,12 +3,12 @@
     "source":  "YouTube Data API v3",
     "channelId":  "UCHPes4lqVxxQ0KG8mNfGcAw",
     "handle":  "@toogoodtech",
-    "fetchedAt":  "2026-12-08T06:08:44.1184921Z",
+    "fetchedAt":  "2026-12-14T15:00:02.7213615Z",
     "public":  {
                    "title":  "Too Good Tech",
-                   "subscriberCount":  553,
-                   "viewCount":  236745,
-                   "videoCount":  119
+                   "subscriberCount":  563,
+                   "viewCount":  245436,
+                   "videoCount":  121
                },
     "creatorAnalytics":  {
                              "source":  "YouTube Studio",
@@ -78,18 +78,27 @@
                                                 "videoId":  "h-HXN-outqk",
                                                 "title":  "Hume Band 2.0 Review — A Huge Upgrade, But Not Perfect",
                                                 "publishedAt":  "2026-08-06T15:29:57-07:00",
-                                                "views":  33989,
-                                                "likes":  230,
+                                                "views":  34429,
+                                                "likes":  234,
                                                 "comments":  77
                                             }
                    },
     "recentVideos":  [
                          {
+                             "id":  "JzAsDqurkkM",
+                             "title":  "I Recorded This Entire Review on a $45 Mic (Etour BL600)",
+                             "publishedAt":  "2026-12-10T17:00:15Z",
+                             "views":  205,
+                             "likes":  5,
+                             "comments":  5,
+                             "duration":  "PT5M8S"
+                         },
+                         {
                              "id":  "y0NseUzHFnI",
                              "title":  "RGB on a Mic Boom Arm?! FIFINE BM66 Pro vs BM88 Pro",
                              "publishedAt":  "2026-12-03T18:30:29Z",
-                             "views":  1247,
-                             "likes":  3,
+                             "views":  3010,
+                             "likes":  4,
                              "comments":  2,
                              "duration":  "PT7M46S"
                          },
@@ -97,7 +106,7 @@
                              "id":  "-ZbqTWnFIFA",
                              "title":  "My Basement KILLED my PC... Aeocky 50 Pint Dehumidifier",
                              "publishedAt":  "2026-11-11T22:59:26Z",
-                             "views":  10877,
+                             "views":  10905,
                              "likes":  5,
                              "comments":  9,
                              "duration":  "PT6M9S"
@@ -106,7 +115,7 @@
                              "id":  "8DFPzUA7Y9Y",
                              "title":  "FIFINE AM8PROT vs. Shure MV7X: Are You Serious...",
                              "publishedAt":  "2026-10-27T20:55:42Z",
-                             "views":  793,
+                             "views":  824,
                              "likes":  12,
                              "comments":  19,
                              "duration":  "PT11M4S"
@@ -115,7 +124,7 @@
                              "id":  "cHCOJgNCj4U",
                              "title":  "Is a $13 Wallet Tracker Any Good? UQO T2 Review",
                              "publishedAt":  "2026-10-25T21:46:21Z",
-                             "views":  2929,
+                             "views":  2943,
                              "likes":  8,
                              "comments":  16,
                              "duration":  "PT7M21S"
@@ -124,19 +133,10 @@
                              "id":  "Gp6tK6jcvr8",
                              "title":  "NUBWO HG08 Review: So Much to Like, One Thing I\u0027d Change",
                              "publishedAt":  "2026-10-13T15:26:57Z",
-                             "views":  1110,
+                             "views":  1111,
                              "likes":  7,
                              "comments":  8,
                              "duration":  "PT7M37S"
-                         },
-                         {
-                             "id":  "VKxyFxZWd4U",
-                             "title":  "I Tested the $40 SOUNDPEATS Air6 HS — Here Is The Result",
-                             "publishedAt":  "2026-10-04T19:11:14Z",
-                             "views":  1238,
-                             "likes":  12,
-                             "comments":  8,
-                             "duration":  "PT8M25S"
                          }
                      ]
 }
