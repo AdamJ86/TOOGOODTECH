@@ -1,14 +1,14 @@
 /* TooGoodTech — data layer.
    Production file lives at ./channel-data.json (refreshed outside the browser;
    no API key is ever shipped to the client). FALLBACK below mirrors the
-   snapshot dated 2026-12-23T20:58:09.2225175Z and is used only if that fetch fails. */
+   snapshot dated 2026-12-23T21:14:23.6167156Z and is used only if that fetch fails. */
 
 export const FALLBACK = {
     "schemaVersion":  1,
     "source":  "YouTube Data API v3",
     "channelId":  "UCHPes4lqVxxQ0KG8mNfGcAw",
     "handle":  "@toogoodtech",
-    "fetchedAt":  "2026-12-23T20:58:09.2225175Z",
+    "fetchedAt":  "2026-12-23T21:14:23.6167156Z",
     "public":  {
                    "title":  "Too Good Tech",
                    "subscriberCount":  572,
@@ -104,7 +104,7 @@ export const FALLBACK = {
                              "id":  "JzAsDqurkkM",
                              "title":  "Can a $45 Mic Actually Sound Professional?",
                              "publishedAt":  "2026-12-10T17:00:15Z",
-                             "views":  395,
+                             "views":  394,
                              "likes":  6,
                              "comments":  6,
                              "duration":  "PT5M8S"
@@ -113,7 +113,7 @@ export const FALLBACK = {
                              "id":  "y0NseUzHFnI",
                              "title":  "RGB on a Mic Boom Arm?! FIFINE BM66 Pro vs BM88 Pro",
                              "publishedAt":  "2026-12-03T18:30:29Z",
-                             "views":  3377,
+                             "views":  3375,
                              "likes":  5,
                              "comments":  2,
                              "duration":  "PT7M46S"
@@ -307,9 +307,9 @@ export function hydrateCampaign(root, data) {
   });
 }
 
-export async function hydratePage(root) {
+export async function hydratePage(root, url) {
   if (!root) return null;
-  const { data } = await loadChannelData();
+  const { data } = await loadChannelData(url);
   hydrateNumbers(root, data);
   hydrateVideoSlots(root, data.recentVideos || []);
   hydrateCampaign(root, data);
