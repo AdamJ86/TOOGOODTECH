@@ -1,14 +1,14 @@
 /* TooGoodTech — data layer.
    Production file lives at ./channel-data.json (refreshed outside the browser;
    no API key is ever shipped to the client). FALLBACK below mirrors the
-   snapshot dated 2026-12-23T20:53:39.6483616Z and is used only if that fetch fails. */
+   snapshot dated 2026-12-23T20:58:09.2225175Z and is used only if that fetch fails. */
 
 export const FALLBACK = {
     "schemaVersion":  1,
     "source":  "YouTube Data API v3",
     "channelId":  "UCHPes4lqVxxQ0KG8mNfGcAw",
     "handle":  "@toogoodtech",
-    "fetchedAt":  "2026-12-23T20:53:39.6483616Z",
+    "fetchedAt":  "2026-12-23T20:58:09.2225175Z",
     "public":  {
                    "title":  "Too Good Tech",
                    "subscriberCount":  572,
@@ -58,16 +58,17 @@ export const FALLBACK = {
                                               }
                          },
     "brandProof":  {
-                       "paidPartnerships":  6,
+                       "paidPartnerships":  7,
                        "paidPartnerNames":  [
                                                 "FIFINE",
                                                 "Hume Health",
                                                 "Stellar Data Recovery",
                                                 "NUBWO",
                                                 "Arboleaf",
-                                                "UQO"
+                                                "UQO",
+                                                "Plaud"
                                             ],
-                       "productCollaborations":  8,
+                       "productCollaborations":  9,
                        "productCollaborationNames":  [
                                                          "Keychron",
                                                          "Neewer",
@@ -76,14 +77,15 @@ export const FALLBACK = {
                                                          "USmile",
                                                          "Xvive",
                                                          "SOUNDPEATS",
-                                                         "LiberNovo"
+                                                         "LiberNovo",
+                                                         "Etour"
                                                      ],
                        "featuredCampaign":  {
                                                 "brand":  "Hume Health",
                                                 "videoId":  "h-HXN-outqk",
                                                 "title":  "Hume Band 2.0 Review — A Huge Upgrade, But Not Perfect",
                                                 "publishedAt":  "2026-08-06T15:29:57-07:00",
-                                                "views":  34869,
+                                                "views":  34872,
                                                 "likes":  237,
                                                 "comments":  77
                                             }
@@ -102,7 +104,7 @@ export const FALLBACK = {
                              "id":  "JzAsDqurkkM",
                              "title":  "Can a $45 Mic Actually Sound Professional?",
                              "publishedAt":  "2026-12-10T17:00:15Z",
-                             "views":  394,
+                             "views":  395,
                              "likes":  6,
                              "comments":  6,
                              "duration":  "PT5M8S"
@@ -111,7 +113,7 @@ export const FALLBACK = {
                              "id":  "y0NseUzHFnI",
                              "title":  "RGB on a Mic Boom Arm?! FIFINE BM66 Pro vs BM88 Pro",
                              "publishedAt":  "2026-12-03T18:30:29Z",
-                             "views":  3375,
+                             "views":  3377,
                              "likes":  5,
                              "comments":  2,
                              "duration":  "PT7M46S"
@@ -202,6 +204,8 @@ export const thumbUrl = (id, q = 'hqdefault') => 'https://i.ytimg.com/vi/' + id 
 
 /* Category labels are editorial, derived from each video's own subject. */
 const CATEGORY = {
+  T7BLgrXZOTA: 'Desk Setup',
+  JzAsDqurkkM: 'Audio',
   y0NseUzHFnI: 'Creator Gear',
   '-ZbqTWnFIFA': 'Smart Home',
   '8DFPzUA7Y9Y': 'Audio',
@@ -228,6 +232,7 @@ export const BRANDS = [
   { name: 'NUBWO', category: 'Gaming audio', url: 'https://www.nubwo.com', kind: 'Paid' },
   { name: 'Arboleaf', category: 'Smart wellness', url: 'https://www.arboleaf.com', kind: 'Paid' },
   { name: 'UQO', category: 'Smart trackers', url: 'https://www.youtube.com/watch?v=cHCOJgNCj4U', kind: 'Paid' },
+  { name: 'Plaud', category: 'AI voice recorders', url: 'https://www.plaud.ai', kind: 'Paid' },
   { name: 'Keychron', category: 'Mechanical keyboards', url: 'https://keychron.com', kind: 'Collab' },
   { name: 'Neewer', category: 'Lighting & photography', url: 'https://neewer.com', kind: 'Collab' },
   { name: 'Sabrent', category: 'Storage & accessories', url: 'https://sabrent.com', kind: 'Collab' },
@@ -235,7 +240,8 @@ export const BRANDS = [
   { name: 'USmile', category: 'Oral care tech', url: 'https://www.usmile.com', kind: 'Collab' },
   { name: 'Xvive', category: 'Wireless audio', url: 'https://xvive.com/audio/', kind: 'Collab' },
   { name: 'SOUNDPEATS', category: 'Earbuds & audio', url: 'https://www.soundpeats.com', kind: 'Collab' },
-  { name: 'LiberNovo', category: 'Ergonomic seating', url: 'https://www.libernovo.com', kind: 'Collab' }
+  { name: 'LiberNovo', category: 'Ergonomic seating', url: 'https://www.libernovo.com', kind: 'Collab' },
+  { name: 'Etour', category: 'USB microphones', url: 'https://www.youtube.com/watch?v=JzAsDqurkkM', kind: 'Collab' }
 ];
 
 export const FORMSPREE_ENDPOINT = 'https://formspree.io/f/mjglwkgw';

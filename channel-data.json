@@ -3,7 +3,7 @@
     "source":  "YouTube Data API v3",
     "channelId":  "UCHPes4lqVxxQ0KG8mNfGcAw",
     "handle":  "@toogoodtech",
-    "fetchedAt":  "2026-12-23T20:53:39.6483616Z",
+    "fetchedAt":  "2026-12-23T20:58:09.2225175Z",
     "public":  {
                    "title":  "Too Good Tech",
                    "subscriberCount":  572,
@@ -53,16 +53,17 @@
                                               }
                          },
     "brandProof":  {
-                       "paidPartnerships":  6,
+                       "paidPartnerships":  7,
                        "paidPartnerNames":  [
                                                 "FIFINE",
                                                 "Hume Health",
                                                 "Stellar Data Recovery",
                                                 "NUBWO",
                                                 "Arboleaf",
-                                                "UQO"
+                                                "UQO",
+                                                "Plaud"
                                             ],
-                       "productCollaborations":  8,
+                       "productCollaborations":  9,
                        "productCollaborationNames":  [
                                                          "Keychron",
                                                          "Neewer",
@@ -71,14 +72,15 @@
                                                          "USmile",
                                                          "Xvive",
                                                          "SOUNDPEATS",
-                                                         "LiberNovo"
+                                                         "LiberNovo",
+                                                         "Etour"
                                                      ],
                        "featuredCampaign":  {
                                                 "brand":  "Hume Health",
                                                 "videoId":  "h-HXN-outqk",
                                                 "title":  "Hume Band 2.0 Review — A Huge Upgrade, But Not Perfect",
                                                 "publishedAt":  "2026-08-06T15:29:57-07:00",
-                                                "views":  34869,
+                                                "views":  34872,
                                                 "likes":  237,
                                                 "comments":  77
                                             }
@@ -97,7 +99,7 @@
                              "id":  "JzAsDqurkkM",
                              "title":  "Can a $45 Mic Actually Sound Professional?",
                              "publishedAt":  "2026-12-10T17:00:15Z",
-                             "views":  394,
+                             "views":  395,
                              "likes":  6,
                              "comments":  6,
                              "duration":  "PT5M8S"
@@ -106,7 +108,7 @@
                              "id":  "y0NseUzHFnI",
                              "title":  "RGB on a Mic Boom Arm?! FIFINE BM66 Pro vs BM88 Pro",
                              "publishedAt":  "2026-12-03T18:30:29Z",
-                             "views":  3375,
+                             "views":  3377,
                              "likes":  5,
                              "comments":  2,
                              "duration":  "PT7M46S"
