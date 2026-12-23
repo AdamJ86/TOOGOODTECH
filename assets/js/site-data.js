@@ -1,18 +1,18 @@
 /* TooGoodTech — data layer.
    Production file lives at ./channel-data.json (refreshed outside the browser;
    no API key is ever shipped to the client). FALLBACK below mirrors the
-   snapshot dated 2026-12-21T15:00:02.2945058Z and is used only if that fetch fails. */
+   snapshot dated 2026-12-23T20:53:39.6483616Z and is used only if that fetch fails. */
 
 export const FALLBACK = {
     "schemaVersion":  1,
     "source":  "YouTube Data API v3",
     "channelId":  "UCHPes4lqVxxQ0KG8mNfGcAw",
     "handle":  "@toogoodtech",
-    "fetchedAt":  "2026-12-21T15:00:02.2945058Z",
+    "fetchedAt":  "2026-12-23T20:53:39.6483616Z",
     "public":  {
                    "title":  "Too Good Tech",
-                   "subscriberCount":  570,
-                   "viewCount":  253442,
+                   "subscriberCount":  572,
+                   "viewCount":  255861,
                    "videoCount":  122
                },
     "creatorAnalytics":  {
@@ -83,7 +83,7 @@ export const FALLBACK = {
                                                 "videoId":  "h-HXN-outqk",
                                                 "title":  "Hume Band 2.0 Review — A Huge Upgrade, But Not Perfect",
                                                 "publishedAt":  "2026-08-06T15:29:57-07:00",
-                                                "views":  34808,
+                                                "views":  34869,
                                                 "likes":  237,
                                                 "comments":  77
                                             }
@@ -93,7 +93,7 @@ export const FALLBACK = {
                              "id":  "T7BLgrXZOTA",
                              "title":  "I Tested a $1,283 Ergonomic Chair… Now I Get It",
                              "publishedAt":  "2026-12-15T19:56:49Z",
-                             "views":  1099,
+                             "views":  1249,
                              "likes":  2,
                              "comments":  2,
                              "duration":  "PT8M21S"
@@ -102,7 +102,7 @@ export const FALLBACK = {
                              "id":  "JzAsDqurkkM",
                              "title":  "Can a $45 Mic Actually Sound Professional?",
                              "publishedAt":  "2026-12-10T17:00:15Z",
-                             "views":  391,
+                             "views":  394,
                              "likes":  6,
                              "comments":  6,
                              "duration":  "PT5M8S"
@@ -111,8 +111,8 @@ export const FALLBACK = {
                              "id":  "y0NseUzHFnI",
                              "title":  "RGB on a Mic Boom Arm?! FIFINE BM66 Pro vs BM88 Pro",
                              "publishedAt":  "2026-12-03T18:30:29Z",
-                             "views":  3356,
-                             "likes":  4,
+                             "views":  3375,
+                             "likes":  5,
                              "comments":  2,
                              "duration":  "PT7M46S"
                          },
@@ -129,7 +129,7 @@ export const FALLBACK = {
                              "id":  "8DFPzUA7Y9Y",
                              "title":  "FIFINE AM8PROT vs. Shure MV7X: Are You Serious...",
                              "publishedAt":  "2026-10-27T20:55:42Z",
-                             "views":  847,
+                             "views":  860,
                              "likes":  12,
                              "comments":  19,
                              "duration":  "PT11M4S"
@@ -138,7 +138,7 @@ export const FALLBACK = {
                              "id":  "cHCOJgNCj4U",
                              "title":  "Is a $13 Wallet Tracker Any Good? UQO T2 Review",
                              "publishedAt":  "2026-10-25T21:46:21Z",
-                             "views":  2959,
+                             "views":  2962,
                              "likes":  8,
                              "comments":  16,
                              "duration":  "PT7M21S"
